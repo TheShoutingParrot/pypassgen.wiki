@@ -3,6 +3,7 @@ Welcome to the pyPassGen wiki!
 This program is a small cli program for generating random passwords.
 
 **Usage:**
+
 main.py -c <chars> -w <words> -l <length>
 
 The <chars> are the characters included in the password.
@@ -32,6 +33,7 @@ Example usage: main.py -c all -w n -l 13
 Recommended password length is 20+ characters, if you can't remember a password that long then use a password manager.
 
 **Why you should use pyPassGen**
+
 Using a random password generator is great, it generates a password with no real pattern
 and usually are better than human generated passwords.
 
@@ -40,9 +42,11 @@ pyPassGen is good because that I know there is no good cli password generator.
 For me this is a learning project but I hope you can usage.
 
 **Dependencies**
+
 Currently it only uses termcolor, termcolor is kind of useless if you don't want colors in this program.
 Termcolor is used for displaying color in the terminal.
 https://pypi.org/project/termcolor/
 
 **Installation**
+
 The installation is simple. Download this repo and then download termcolor (see dependencies).
